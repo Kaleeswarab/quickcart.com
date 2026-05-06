@@ -1,0 +1,14 @@
+{
+ "name": "quickcart-frontend",
+ "version": "1.0",
+ "description": "Website about QuickCart.com - Online Store",
+ "scripts" : {
+  "run":"react-scripts start",
+  "build":"react-scripts build"
+ },
+ "dependencies": {
+  "axios":"1.6.0",
+  "react":"^18.2.0",
+  "react-dom":"^18.2.0"
+ }
+}

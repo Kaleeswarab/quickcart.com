@@ -1,0 +1,4 @@
+apiVersion : v2
+name: quickcart
+description: A Helm chart for QuickCart application
+version: 1.0.0
